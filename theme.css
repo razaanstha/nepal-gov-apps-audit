@@ -1,0 +1,71 @@
+@font-face {
+  font-family: "Space Mono";
+  src: url("fonts/SpaceMono-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Space Mono";
+  src: url("fonts/SpaceMono-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Space Mono";
+  src: url("fonts/SpaceMono-Italic.ttf") format("truetype");
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Space Mono";
+  src: url("fonts/SpaceMono-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+:root {
+  color-scheme: light dark;
+  --paper: #fff;
+  --ink: #102f3a;
+  --muted: #465960;
+  --sea: #006961;
+  --rust: #b73722;
+  --warning: #805105;
+  --rule: #d3dddf;
+  --band: #edf2f3;
+  --hover: #f3f8f8;
+  --track: #e2e9eb;
+  --stripe: #e79278;
+  --head: #102f3a;
+  --green: var(--sea);
+  --red: var(--rust);
+  --mono: "Space Mono", "Noto Sans Devanagari", "Devanagari Sangam MN", monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0c151c;
+    --ink: #edf4f6;
+    --muted: #b4c7ce;
+    --sea: #67d5c3;
+    --rust: #ff917a;
+    --warning: #ffcf77;
+    --rule: #344752;
+    --band: #1c2d37;
+    --hover: #162631;
+    --track: #293d47;
+    --stripe: #b14934;
+    --head: #233d49;
+  }
+}
+html,body { background:var(--paper); color:var(--ink); font-family:var(--mono) }
+input,select,button,option { font-family:var(--mono); color:var(--ink); background:var(--paper) }
+input::placeholder { color:var(--muted); opacity:1 }
+:focus-visible { outline:3px solid var(--sea); outline-offset:3px }
+a { color:var(--sea) }
+h1,h2 { text-wrap:balance }
+h1 { font-weight:700 }
+h2 { color:var(--rust) }
+thead,th { color:white; background:var(--head) }
+hr { border:0; border-top:1px solid var(--rule) }
+@media print {
+  :root {color-scheme:light; --paper:white; --ink:black; --muted:#333; --sea:#006961; --rust:#b73722; --rule:#bbb; --band:#eee; --warning:#805105}
+}
